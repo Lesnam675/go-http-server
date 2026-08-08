@@ -9,8 +9,6 @@ WORKDIR /app
 # Docker can cache the dependency-download layer.
 COPY go.mod ./
 
-RUN go mod download
-
 # Now copy the actual source code.
 COPY . .
 
