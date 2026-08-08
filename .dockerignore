@@ -1,0 +1,12 @@
+.git
+.github
+.gitignore
+
+README.md
+
+*.exe
+
+.env
+
+.vscode
+.idea
