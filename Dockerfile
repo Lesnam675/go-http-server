@@ -7,7 +7,7 @@ WORKDIR /app
 
 # Copy dependency files first.
 # Docker can cache the dependency-download layer.
-COPY go.mod go.sum ./
+COPY go.mod ./
 
 RUN go mod download
 
