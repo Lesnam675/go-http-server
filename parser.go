@@ -41,7 +41,7 @@ func parseRequest(data string) (*Request, error) {
 		Headers: make(map[string]string),
 	}
 
-	// Parse headers
+	// Parse headers.....
 	i := 1
 	for ; i < len(lines); i++ {
 		if lines[i] == "" {
