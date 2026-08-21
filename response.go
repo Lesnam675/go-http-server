@@ -33,7 +33,7 @@ func (resp *Response) MarshalHTTP() []byte {
 	builder.WriteString("\r\n")
 	headers := builder.String()
 
-	body := resp.Body
+	body := resp.Body 
 
 	httpResponse := []byte(statusLine + headers + body)
 	return httpResponse
