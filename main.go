@@ -22,7 +22,7 @@ func handleConnection(conn net.Conn, router *Router) {
 
 	for {
 
-		err := conn.SetReadDeadline(time.Now().Add(30 * time.Second))
+		err := conn.SetReadDeadline(time.Now().Add(100 * time.Second))
 		if err != nil {
 			fmt.Println("Failed to set read deadline:", err)
 			return
@@ -133,7 +133,7 @@ func main() {
 			fmt.Println(err)
 			continue
 		} else {
-			fmt.Println("Accepted connection from", conn.RemoteAddr())
+			// fmt.Println("Accepted connection from", conn.RemoteAddr())
 		}
 		go handleConnection(conn, router)
 		// fmt.Println("Goroutines:", runtime.NumGoroutine())

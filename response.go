@@ -33,7 +33,7 @@ func (resp *Response) MarshalHTTP() []byte {
 	builder.WriteString("\r\n")
 	headers := builder.String()
 
-	body := resp.Body 
+	body := resp.Body
 
 	httpResponse := []byte(statusLine + headers + body)
 	return httpResponse
@@ -42,7 +42,7 @@ func (resp *Response) MarshalHTTP() []byte {
 func writeResponse(conn net.Conn, resp *Response) error {
 	httpResponse := resp.MarshalHTTP()
 
-	err := conn.SetWriteDeadline(time.Now().Add(30 * time.Second))
+	err := conn.SetWriteDeadline(time.Now().Add(100 * time.Second))
 	if err != nil {
 		return err
 	}
